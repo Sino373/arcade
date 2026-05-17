@@ -1673,6 +1673,7 @@ window.redeemCode = function(){
 
 })();
 </script>
+
 <!--
 ═══════════════════════════════════════════════════════════════
   AURA RNG — EXPANSION PATCH
@@ -2683,6 +2684,7 @@ window.redeemCode = function(){
     if(!grid) return;
     grid.innerHTML = '';
     RARITY_RANK.forEach(rarity => {
+      if(rarity === 'Impossible') return;
       const r = RARITIES[rarity];
       const active = st.autoCfg.stopRarities.includes(rarity);
       const el = document.createElement('div');
@@ -2733,6 +2735,6 @@ window.redeemCode = function(){
 
 })();
 </script>
-  
+
 </body>
 </html>
